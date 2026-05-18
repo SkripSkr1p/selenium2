@@ -15,7 +15,7 @@ def pytest_addoption(parser):
 
 # ---------- Helper functions ----------
 def generate_a_email(min_a=1, max_a=30, domain="gmail.com"):
-    name = 'f' * random.randint(min_a, max_a)
+    name = 'g' * random.randint(min_a, max_a)
     return f"{name}@{domain}"
 
 # ---------- Fixtures ----------
